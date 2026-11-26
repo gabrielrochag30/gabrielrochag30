@@ -19,7 +19,7 @@ Tenho interesse em **backend, bancos de dados** e estou começando a estudar lin
 - Resolução de problemas  
 - Atendimento ao público  
 - Gestão financeira  
-- Excel (avançado)    
+- Excel    
 
 ---
 
