@@ -22,7 +22,7 @@
 
 ## 👋 Sobre mim
 
-Olá, eu sou o **Gabriel**! Sou estudante de **Análise e Desenvolvimento de Sistemas (ADS)** e participo do programa de **Residência em TIC do Serratec**.
+Meu nome é **Gabriel**! Sou estudante de **Análise e Desenvolvimento de Sistemas (ADS)** e participo do programa de **Residência em TIC do Serratec**.
 
 Tenho interesse em **Desenvolvimento de Software**, com foco em **Full Stack**, e estou construindo meu conhecimento técnico e prático na área.
 
