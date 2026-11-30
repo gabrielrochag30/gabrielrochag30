@@ -38,7 +38,6 @@ Tenho interesse em **Desenvolvimento de Software**, com foco em **Full Stack**, 
 - **Java** com Programação Orientada a Objetos
 - **HTML, CSS e JavaScript** para desenvolvimento Web
 - **Criação e integração de APIs REST**
-- **Python**
 
 </td>
 <td width="50%" valign="top">
@@ -95,17 +94,6 @@ Antes da TI, desenvolvi competências em outras áreas que complementam minha fo
 - Me desenvolver como profissional na área de TI
 - Criar projetos práticos Full Stack
 - Construir um portfólio que mostre meu aprendizado e evolução
-
----
-
-## 📊 Estatísticas do GitHub
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=gabrielrochag30&show_icons=true&icon_color=A78BFA&title_color=C4B5FD&text_color=E5E7EB&bg_color=0f0c29&hide_border=true&include_all_commits=true&count_private=true" alt="Estatísticas do GitHub"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gabrielrochag30&layout=compact&title_color=C4B5FD&text_color=E5E7EB&bg_color=0f0c29&hide_border=true" alt="Linguagens mais usadas"/>
-
-</div>
 
 ---
 
