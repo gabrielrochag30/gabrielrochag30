@@ -58,12 +58,6 @@ Tenho interesse em **Desenvolvimento de Software**, com foco em **Full Stack**, 
 
 <img src="https://skillicons.dev/icons?i=java,html,css,js,git,github,vscode,powerbi&theme=dark" alt="Tecnologias"/>
 
-<br/><br/>
-
-<img src="https://img.shields.io/badge/SQL-Banco%20de%20Dados-4C1D95?style=for-the-badge&logo=databricks&logoColor=white" alt="SQL"/>
-<img src="https://img.shields.io/badge/API%20REST-Integra%C3%A7%C3%A3o-5B21B6?style=for-the-badge&logo=fastapi&logoColor=white" alt="API REST"/>
-<img src="https://img.shields.io/badge/Excel-Planilhas-6D28D9?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel"/>
-
 </div>
 
 ---
@@ -85,7 +79,7 @@ Antes da TI, desenvolvi competências em outras áreas que complementam minha fo
 ## 🌍 Idiomas
 
 - 🇧🇷 **Português**: nativo
-- 🇺🇸 **Inglês**: intermediário
+- 🇺🇸 **Inglês**: avançado
 
 ---
 
