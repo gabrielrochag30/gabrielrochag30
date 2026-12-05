@@ -20,7 +20,7 @@
 
 ---
 
-## 👋 Sobre mim
+## <img src="./icons/astronauta.svg" width="40" height="36" align="absmiddle" alt=""/> Sobre mim
 
 Meu nome é **Gabriel**! Sou estudante de **Análise e Desenvolvimento de Sistemas (ADS)** e participo do programa de **Residência em TIC do Serratec**.
 
@@ -28,7 +28,7 @@ Tenho interesse em **Desenvolvimento de Software**, com foco em **Full Stack**, 
 
 ---
 
-## 📚 Estudando atualmente
+## <img src="./icons/telescopio.svg" width="40" height="36" align="absmiddle" alt=""/> Estudando atualmente
 
 <table>
 <tr>
@@ -52,7 +52,7 @@ Tenho interesse em **Desenvolvimento de Software**, com foco em **Full Stack**, 
 
 ---
 
-## 🧰 Tecnologias
+## <img src="./icons/foguete.svg" width="40" height="36" align="absmiddle" alt=""/> Tecnologias
 
 <div align="center">
 
@@ -62,7 +62,7 @@ Tenho interesse em **Desenvolvimento de Software**, com foco em **Full Stack**, 
 
 ---
 
-## 💼 Experiência e habilidades
+## <img src="./icons/satelite.svg" width="40" height="36" align="absmiddle" alt=""/> Experiência e habilidades
 
 Antes da TI, desenvolvi competências em outras áreas que complementam minha formação técnica:
 
@@ -76,14 +76,14 @@ Antes da TI, desenvolvi competências em outras áreas que complementam minha fo
 
 ---
 
-## 🌍 Idiomas
+## <img src="./icons/planeta.svg" width="40" height="36" align="absmiddle" alt=""/> Idiomas
 
-- 🇧🇷 **Português**: nativo
-- 🇺🇸 **Inglês**: avançado
+- **Português**: nativo
+- **Inglês**: avançado
 
 ---
 
-## 🎯 Objetivos
+## <img src="./icons/estrela.svg" width="40" height="36" align="absmiddle" alt=""/> Objetivos
 
 - Me desenvolver como profissional na área de TI
 - Criar projetos práticos Full Stack
@@ -91,7 +91,7 @@ Antes da TI, desenvolvi competências em outras áreas que complementam minha fo
 
 ---
 
-## 📫 Contato
+## <img src="./icons/antena.svg" width="40" height="36" align="absmiddle" alt=""/> Contato
 
 Estou aberto a conexões, projetos e oportunidades. Vamos conversar!
 
